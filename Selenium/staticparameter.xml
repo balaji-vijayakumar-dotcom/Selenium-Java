@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Static data" thread-count="5" parallel="classes">
+
+	<parameter name="url" value="http://leaftaps.com/opentaps/control/main"> </parameter>
+	<parameter name="username" value="Demosalesmanager"> </parameter>
+	<parameter name="password" value="crmsfa"> </parameter>
+
+	<test name="LeadsTest">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="week5.day2.CreateLead" />
+			<class name="week5.day2.EditLead" />
+		</classes>
+	</test> <!--
+	
+	Test -->
+</suite> <!--
+Suite -->

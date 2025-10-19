@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [Static data]" guice-stage="DEVELOPMENT">
+  <parameter name="password" value="crmsfa"/>
+  <parameter name="url" value="http://leaftaps.com/opentaps/control/main"/>
+  <parameter name="username" value="Demosalesmanager"/>
+  <test thread-count="5" parallel="classes" name="LeadsTest(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="week5.day2.CreateLead">
+        <methods>
+          <include name="Precondition"/>
+          <include name="createLead"/>
+          <include name="Postcondition"/>
+        </methods>
+      </class> <!-- week5.day2.CreateLead -->
+    </classes>
+  </test> <!-- LeadsTest(failed) -->
+</suite> <!-- Failed suite [Static data] -->
